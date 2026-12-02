@@ -1,26 +1,32 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:2EA043&height=100&section=header" width="100%" />
+<!-- Banner ondulado superior en degradado blanco/oscuro -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:30363D,100:FFFFFF&height=100&section=header" width="100%" />
 
+<!-- Nombre y roles animados con etiquetas de código < /> en blanco -->
 <a href="https://dferram.github.io/Personal-Portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=2EA043&center=true&vCenter=true&width=750&lines=Fernando+Ram%C3%ADrez;Software+Engineer;Procurement+Data+Analyst+Intern" alt="Fernando Ramírez" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&lines=%3C+Fernando+Ram%C3%ADrez+%2F%3E;%3C+Software+Engineer+%2F%3E;%3C+Procurement+Data+Analyst+Intern+%2F%3E" alt="Fernando Ramírez" />
 </a>
 
+<!-- Logos reales subidos a tu repositorio (sin texto) -->
 <p>
-  <img src="https://img.shields.io/badge/Colgate--Palmolive-Procurement_Data_Analyst_Intern-0D1117?style=for-the-badge&labelColor=2EA043" alt="Colgate-Palmolive" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/UAQ-Software_Engineering-0D1117?style=for-the-badge&labelColor=1F6FEB" alt="UAQ" />
+  <img src="./colpal.png" height="44" alt="Colgate-Palmolive" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./Escudo-UAQ.png" height="44" alt="UAQ" />
 </p>
 
+<br/>
+
+<!-- Botones de contacto -->
 <p>
   <a href="https://dferram.github.io/Personal-Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/ferram-garcia">
-    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com/u/dferram/">
-    <img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
   </a>
 </p>
 
@@ -28,7 +34,7 @@
 
 ---
 
-## Tech Stack
+## `// Tech Stack`
 
 <table width="100%">
   <thead>
@@ -88,58 +94,37 @@
 
 ---
 
-## Selected Work
+## `// Selected Work`
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://razo.com.mx">RazoConnect</a></h3>
-      <p><code>B2B SaaS</code> <code>ERP</code> <code>PostgreSQL</code></p>
-      <p>Multi-tenant B2B ERP & e-commerce platform in production featuring automated credit risk scoring and an immutable Kardex inventory ledger.</p>
-      <p>
-        <a href="https://razo.com.mx"><b>Live Platform</b></a> &nbsp;|&nbsp; 
-        <a href="https://github.com/dferram/RazoConnect-Architecture"><b>System Architecture</b></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://fuzzy-logic-zeta.vercel.app/">FuzzyMed</a></h3>
-      <p><code>Fuzzy Logic</code> <code>Clinical Matrix</code></p>
-      <p>Diagnostic support tool evaluating patient symptoms against a 10x15 respiratory disease matrix using fuzzy set intersection to rank probable conditions.</p>
-      <p><a href="https://fuzzy-logic-zeta.vercel.app/"><b>Live Application</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Colgate-Palmolive — Procurement PMO</h3>
-      <p><code>Enterprise BI</code> <code>Process Automation</code></p>
-      <p>Interactive KPI and milestone tracking dashboard built for Mission Hills Direct Procurement, engineered to scale across LATAM manufacturing plants.</p>
-      <p><sub><i>Internal Enterprise Deployment</i></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Colgate-Palmolive — Supplier Capabilities</h3>
-      <p><code>Supply Chain</code> <code>Fuzzy Scoring Model</code></p>
-      <p>Automated supplier capability mapping and evaluation platform supporting data-driven sourcing decisions across Latin America.</p>
-      <p><sub><i>Internal Enterprise Deployment</i></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://heimdall.earth">Heimdall — NASA Space Apps Challenge</a></h3>
-      <p><code>AI Copilot</code> <code>3D Visualization</code> <code>React</code> <code>Three.js</code> <code>Gemini/Groq</code></p>
-      <p>AI-powered spacecraft fire safety dashboard combining an interactive 3D solar system, the <b>FireHazR</b> prediction model, and a streaming multi-provider AI copilot to analyze decades of NASA microgravity combustion data.</p>
-      <p><a href="https://heimdall.earth"><b>Explore at heimdall.earth</b></a></p>
-    </td>
-  </tr>
-</table>
+### <img src="./colpal.png" height="30" alt="Colgate-Palmolive" /> **Colgate-Palmolive — Enterprise Procurement Systems** *(Internal Deployments)*
+
+* **Procurement PMO Dashboard** (`Enterprise BI`, `Process Automation`)  
+  Interactive KPI and milestone tracking platform built for Mission Hills Direct Procurement, engineered to centralize project visibility and scale across LATAM manufacturing plants.
+
+* **Supplier Capabilities Intelligence** (`Supply Chain`, `Fuzzy Scoring Model`)  
+  Automated supplier capability mapping and evaluation platform supporting data-driven sourcing decisions across Latin America.
 
 ---
 
-## Leadership & Community
+* **RazoConnect** — [`razo.com.mx`](https://razo.com.mx) · [`Architecture`](https://github.com/dferram/RazoConnect-Architecture)  
+  Multi-tenant B2B ERP & e-commerce platform in production (`PostgreSQL`, `Node.js`, `React`). Implements tenant data isolation, automated credit risk scoring, and an immutable Kardex inventory ledger.
+
+* <img src="https://cdn.simpleicons.org/nasa/white" height="40" alt="NASA" /> **Heimdall — NASA Space Apps Challenge** — [`heimdall.earth`](https://heimdall.earth)  
+  AI-powered spacecraft fire safety dashboard (`React`, `Three.js`, `Gemini / Groq`). Combines an interactive 3D solar system, the **FireHazR** prediction model, and a streaming multi-provider AI copilot to analyze decades of NASA microgravity combustion experiments.
+
+* <img src="./Escudo-UAQ.png" height="50" alt="UAQ" /> **Autonomous Drone Patrol System** — [`Repository`](https://github.com/AngelCenArr/drones-backend)  
+  Backend, simulation, and flight control platform built for UAQ (`Python`, `FastAPI`, `DroneKit`, `ArduPilot SITL`, `PostgreSQL`). Engineered autonomous flight control modules, MAVProxy/SITL campus simulation, normative route validation, and CI/CD pipelines.
+
+* <img src="./Escudo-UAQ.png" height="40" alt="UAQ" /> **FuzzyMed** — [`fuzzy-logic-zeta.vercel.app`](https://fuzzy-logic-zeta.vercel.app/)  
+  Clinical decision-support engine (`TypeScript`, `Fuzzy Logic`). Evaluates patient symptoms against a 10×15 respiratory pathology matrix using fuzzy set intersection to output ranked diagnostic probabilities.
+---
+
+## `// Leadership & Community`
 
 - **Git & GitHub Workshop Instructor — SAC 2026 (UAQ)**  
   Led a two-day hands-on workshop on Git workflows, collaborative branching strategies, and developer branding.  
   <a href="https://github.com/dferram/github-course-teamwork"><b>Course Materials</b></a>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:2EA043&height=80&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:30363D,100:FFFFFF&height=80&section=footer" width="100%" />
 </div>

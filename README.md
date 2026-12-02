@@ -83,7 +83,7 @@
 * <img src="https://cdn.simpleicons.org/nasa/white" height="40" alt="NASA" /> **Heimdall — NASA Space Apps Challenge** — [`heimdall.earth`](https://heimdall.earth)  
   AI-powered spacecraft fire safety dashboard (`React`, `Three.js`, `Gemini / Groq`). Combines an interactive 3D solar system, the **FireHazR** prediction model, and a streaming multi-provider AI copilot to analyze decades of NASA microgravity combustion experiments.
 
-* <img src="./Escudo-UAQ.png" height="50" alt="UAQ" /> **Autonomous Drone Patrol System** — [`Repository`](https://github.com/AngelCenArr/drones-backend)  
+* <img src="./Escudo-UAQ.png" height="40" alt="UAQ" /> **Autonomous Drone Patrol System** — [`Repository`](https://github.com/AngelCenArr/drones-backend)  
   Backend, simulation, and flight control platform built for UAQ (`Python`, `FastAPI`, `DroneKit`, `ArduPilot SITL`, `PostgreSQL`). Engineered autonomous flight control modules, MAVProxy/SITL campus simulation, normative route validation, and CI/CD pipelines.
 
 * <img src="./Escudo-UAQ.png" height="40" alt="UAQ" /> **FuzzyMed** — [`fuzzy-logic-zeta.vercel.app`](https://fuzzy-logic-zeta.vercel.app/)  

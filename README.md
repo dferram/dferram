@@ -36,7 +36,7 @@
 
 ## `// Tech Stack`
 
-<table width="100%">
+<table width="200%">
   <thead>
     <tr>
       <th align="left" width="22%">Domain</th>

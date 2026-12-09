@@ -69,12 +69,6 @@
 
 ### <img src="./colpal.png" height="30" alt="Colgate-Palmolive" /> **Colgate-Palmolive — Enterprise Procurement Systems** *(Internal Deployments)*
 
-* **Procurement PMO Dashboard** (`Enterprise BI`, `Process Automation`)  
-  Interactive KPI and milestone tracking platform built for Mission Hills Direct Procurement, engineered to centralize project visibility and scale across LATAM manufacturing plants.
-
-* **Supplier Capabilities Intelligence** (`Supply Chain`, `Fuzzy Scoring Model`)  
-  Automated supplier capability mapping and evaluation platform supporting data-driven sourcing decisions across Latin America.
-
 ---
 
 * **RazoConnect** — [`razo.com.mx`](https://razo.com.mx) · [`Architecture`](https://github.com/dferram/RazoConnect-Architecture)  

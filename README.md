@@ -65,7 +65,7 @@
 
 ---
 
-## `// Notable Projects`
+## `// Projects`
 
 ### <img src="./colpal.png" height="30" alt="Colgate-Palmolive" /> **Colgate-Palmolive — Enterprise Procurement Systems** *(Internal Deployments)*
 

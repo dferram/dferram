@@ -11,9 +11,6 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="./Escudo-UAQ.png" height="44" alt="UAQ" />
 </p>
-
-<p>Software Engineering student at UAQ · Procurement Data Analyst Intern at Colgate-Palmolive. I build web apps, automations and data reports.</p>
-
 <br/>
 
 <p>
@@ -83,20 +80,20 @@
 * **RazoConnect** — [`razo.com.mx`](https://razo.com.mx) · [`Architecture`](https://github.com/dferram/RazoConnect-Architecture)  
   B2B e-commerce and ERP platform running in production, built as the only developer (Node.js, Express, PostgreSQL, Azure). Multi-business setup with separate data per business, credit scoring and an inventory ledger.
 
-* <img src="https://cdn.simpleicons.org/nasa/white" height="40" alt="NASA" /> **Heimdall — NASA Space Apps Challenge 2026 · Top 12 of 97 teams** — [`heimdall.earth`](https://heimdall.earth)
-  Spacecraft fire-safety dashboard using NASA combustion data and a fire-risk prediction model.
+* <img src="https://cdn.simpleicons.org/nasa/white" height="40" alt="NASA" /> **Heimdall — NASA Space Apps Challenge 2026 · Top 12 of 97 teams** — [`heimdall.earth`](https://heimdall.earth)  
+  Spacecraft fire safety dashboard with an AI assistant to explore NASA microgravity combustion experiments (React, Three.js).
 
-* **TaskKey — 🏆 Winner, Llamado Troyano (FIF UAQ)** — [`Backend`](https://github.com/dferram/TaskKey-Back) · [`Frontend`](https://github.com/dferram/Taskey-Front)
+* <img src="https://api.iconify.design/octicon/trophy-24.svg?color=%23D4A017" height="40" alt="Trophy" /> **TaskKey — Winner, Llamado Troyano (FIF UAQ)** — [`Backend`](https://github.com/dferram/TaskKey-Back) · [`Frontend`](https://github.com/dferram/Taskey-Front)  
   Gamified parental-control app (FastAPI, PostgreSQL on Azure, React Native).
 
-* **Honatu — freelance project** — [`Repository`](https://github.com/dferram/Honatu-Hidroponia)
+* **Honatu — freelance project** — [`Repository`](https://github.com/dferram/Honatu-Hidroponia)  
   Website and back office for a hydroponics business in Querétaro (Node.js, Express, PostgreSQL, Docker).
 
 * <img src="./Escudo-UAQ.png" height="40" alt="UAQ" /> **Autonomous Drone Patrol System** — [`Repository`](https://github.com/AngelCenArr/drones-backend)  
-  UAQ drone patrol platform with flight control, simulation, and route validation (`Python`, `FastAPI`, `DroneKit`, `ArduPilot SITL`, `PostgreSQL`).
+  Backend, simulation and flight control for drone patrols at UAQ (Python, FastAPI, ArduPilot).
 
 * <img src="./Escudo-UAQ.png" height="40" alt="UAQ" /> **FuzzyMed** — [`fuzzy-logic-zeta.vercel.app`](https://fuzzy-logic-zeta.vercel.app/)  
-  Clinical decision-support app that ranks respiratory conditions from symptoms using fuzzy logic (`TypeScript`).
+  Fuzzy-logic tool that ranks possible respiratory conditions from symptoms (TypeScript).
 
 ---
 

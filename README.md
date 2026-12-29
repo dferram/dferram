@@ -12,17 +12,22 @@
   <img src="./Escudo-UAQ.png" height="44" alt="UAQ" />
 </p>
 
+<p>Software Engineering student at UAQ · Procurement Data Analyst Intern at Colgate-Palmolive. I build web apps, automations and data reports.</p>
+
 <br/>
 
 <p>
   <a href="https://dferram.github.io/Personal-Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/ferram-garcia">
     <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com/u/dferram/">
     <img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
+  </a>
+  <a href="mailto:dferramm@gmail.com">
+    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -42,11 +47,11 @@
   <tbody>
     <tr>
       <td><b>Backend</b></td>
-      <td><img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6"/><img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/><img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933"/><img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB"/></td>
+      <td><img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6"/><img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/><img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933"/><img src="https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=white"/><img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB"/><img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688"/></td>
     </tr>
     <tr>
       <td><b>Data & Analytics</b></td>
-      <td><img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=025E8C"/><img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=white"/><img src="https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=F37626"/><img src="https://img.shields.io/badge/Google_Colab-0D1117?style=for-the-badge&logo=googlecolab&logoColor=F9AB00"/></td>
+      <td><img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=025E8C"/><img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=white"/><img src="https://img.shields.io/badge/Snowflake-0D1117?style=for-the-badge&logo=snowflake&logoColor=29B5E8"/><img src="https://img.shields.io/badge/Domo-0D1117?style=for-the-badge"/></td>
     </tr>
     <tr>
       <td><b>Frontend & UI</b></td>
@@ -67,21 +72,32 @@
 
 ## `// Projects`
 
-### <img src="./colpal.png" height="30" alt="Colgate-Palmolive" /> **Colgate-Palmolive — Enterprise Procurement Systems** *(Internal Deployments)*
+### <img src="./colpal.png" height="30" alt="Colgate-Palmolive" /> Colgate-Palmolive — Procurement Data Analyst Intern *(Jun 2026 – Present · internal tools)*
+
+- Build and maintain internal web apps and automations for the procurement team, with several projects in production.
+- Replaced manual spreadsheets and email follow-ups with dashboards, automated alerts and reports.
+- Build Snowflake/SQL → Domo reports for management.
 
 ---
 
 * **RazoConnect** — [`razo.com.mx`](https://razo.com.mx) · [`Architecture`](https://github.com/dferram/RazoConnect-Architecture)  
-  Multi-tenant B2B ERP & e-commerce platform in production (`PostgreSQL`, `Node.js`, `React`). Implements tenant data isolation, automated credit risk scoring, and an immutable Kardex inventory ledger.
+  B2B e-commerce and ERP platform running in production, built as the only developer (Node.js, Express, PostgreSQL, Azure). Multi-business setup with separate data per business, credit scoring and an inventory ledger.
 
-* <img src="https://cdn.simpleicons.org/nasa/white" height="40" alt="NASA" /> **Heimdall — NASA Space Apps Challenge** — [`heimdall.earth`](https://heimdall.earth)  
-  AI-powered spacecraft fire safety dashboard (`React`, `Three.js`, `Gemini / Groq`). Combines an interactive 3D solar system, the **FireHazR** prediction model, and a streaming multi-provider AI copilot to analyze decades of NASA microgravity combustion experiments.
+* <img src="https://cdn.simpleicons.org/nasa/white" height="40" alt="NASA" /> **Heimdall — NASA Space Apps Challenge 2026 · Top 12 of 97 teams** — [`heimdall.earth`](https://heimdall.earth)
+  Spacecraft fire-safety dashboard using NASA combustion data and a fire-risk prediction model.
+
+* **TaskKey — 🏆 Winner, Llamado Troyano (FIF UAQ)** — [`Backend`](https://github.com/dferram/TaskKey-Back) · [`Frontend`](https://github.com/dferram/Taskey-Front)
+  Gamified parental-control app (FastAPI, PostgreSQL on Azure, React Native).
+
+* **Honatu — freelance project** — [`Repository`](https://github.com/dferram/Honatu-Hidroponia)
+  Website and back office for a hydroponics business in Querétaro (Node.js, Express, PostgreSQL, Docker).
 
 * <img src="./Escudo-UAQ.png" height="40" alt="UAQ" /> **Autonomous Drone Patrol System** — [`Repository`](https://github.com/AngelCenArr/drones-backend)  
-  Backend, simulation, and flight control platform built for UAQ (`Python`, `FastAPI`, `DroneKit`, `ArduPilot SITL`, `PostgreSQL`). Engineered autonomous flight control modules, MAVProxy/SITL campus simulation, normative route validation, and CI/CD pipelines.
+  UAQ drone patrol platform with flight control, simulation, and route validation (`Python`, `FastAPI`, `DroneKit`, `ArduPilot SITL`, `PostgreSQL`).
 
 * <img src="./Escudo-UAQ.png" height="40" alt="UAQ" /> **FuzzyMed** — [`fuzzy-logic-zeta.vercel.app`](https://fuzzy-logic-zeta.vercel.app/)  
-  Clinical decision-support engine (`TypeScript`, `Fuzzy Logic`). Evaluates patient symptoms against a 10×15 respiratory pathology matrix using fuzzy set intersection to output ranked diagnostic probabilities.
+  Clinical decision-support app that ranks respiratory conditions from symptoms using fuzzy logic (`TypeScript`).
+
 ---
 
 ## `// Leadership & Community`
